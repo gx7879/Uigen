@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -r \"from 'ai'\\\\|from \\\\\"ai\\\\\"\\\\|require\\('ai'\\)\\\\|@ai-sdk\" src/ -l 2>&1)",
+      "Bash(npm test:*)",
+      "Bash(npx vitest:*)",
+      "mcp__playwright",
+      "Bash(open http://localhost:3000)"
+    ]
+  }
+}
